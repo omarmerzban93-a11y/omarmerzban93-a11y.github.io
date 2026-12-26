@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omar Maro | Data Analyst Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-hover: #1a2438;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      padding: 72px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 660px;
+      margin-bottom: 24px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+    }
+
+    .btn-primary:hover { background: #7dd3fc; }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: #374151;
+    }
+
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      letter-spacing: -0.01em;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: #374151;
+      transform: translateY(-2px);
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 16px;
+    }
+
+    .metrics {
+      list-style: none;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      color: #d1d5db;
+    }
+
+    .metrics li {
+      margin-bottom: 6px;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .metrics li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .card-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    .card-link:hover { text-decoration: underline; }
+
+    footer {
+      padding: 36px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Data Analyst &amp; BI Developer</span>
+      <h1>Omar Maro</h1>
+      <p class="subtitle">
+        Turning raw data into clear business decisions with SQL, Python, Machine Learning, and Power BI.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="https://github.com/omarmerzban93-a11y" target="_blank" rel="noopener">GitHub Profile</a>
+        <a class="btn btn-secondary" href="mailto:omarmario831@gmail.com">Contact Me</a>
+      </div>
+    </header>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <div>
+            <h3>ICC Men's T20 World Cup — Analytics &amp; Match Prediction</h3>
+            <p>
+              End-to-end pipeline analyzing 19 years of T20 World Cup cricket from raw Cricsheet JSONs to interactive Power BI dashboards and match outcome prediction.
+            </p>
+            <ul class="metrics">
+              <li>Ingested 5,922 T20Is; isolated 334 World Cup matches (76,446 deliveries)</li>
+              <li>Built SQLite database &amp; Plotly phase/venue analyses</li>
+              <li>Trained dynamic Elo Logistic Regression (64.1% accuracy vs. 53.1% baseline)</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQLite / SQL</span>
+              <span class="tag">Plotly</span>
+              <span class="tag">Scikit-Learn</span>
+              <span class="tag">Power BI</span>
+            </div>
+          </div>
+          <a class="card-link" href="https://github.com/omarmerzban93-a11y/t20-worldcup-analytics" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>SQL Data Warehouse Analytics &amp; Reporting</h3>
+            <p>
+              Star-schema T-SQL exploratory analysis, trend tracking, customer/product segmentation, and reusable reporting views on an AdventureWorks-style warehouse.
+            </p>
+            <ul class="metrics">
+              <li>Built <code>gold.report_customers</code> &amp; <code>gold.report_product</code> SQL views</li>
+              <li>Implemented MoM/YoY comparisons, running totals &amp; part-to-whole analysis</li>
+              <li>Segmented customers (VIP, Regular, New) and product cost tiers</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">T-SQL</span>
+              <span class="tag">Data Warehouse</span>
+              <span class="tag">Window Functions</span>
+              <span class="tag">CTEs</span>
+            </div>
+          </div>
+          <a class="card-link" href="https://github.com/omarmerzban93-a11y/sql-exploratory-data-analysis" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-pill">SQL (T-SQL, SQLite)</span>
+        <span class="skill-pill">Python (Pandas, NumPy)</span>
+        <span class="skill-pill">Power BI &amp; Data Modeling</span>
+        <span class="skill-pill">Plotly &amp; Data Visualization</span>
+        <span class="skill-pill">Scikit-Learn (Classification &amp; Elo)</span>
+        <span class="skill-pill">ETL &amp; Data Warehousing</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Omar Maro &middot; Built with GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
