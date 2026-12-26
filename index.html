@@ -205,6 +205,14 @@
 
     .card-link:hover { text-decoration: underline; }
 
+    .card-thumb {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      display: block;
+    }
+
     footer {
       padding: 36px 0;
       text-align: center;
@@ -232,6 +240,7 @@
       <div class="projects-grid">
         <article class="card">
           <div>
+            <img class="card-thumb" src="https://raw.githubusercontent.com/omarmerzban93-a11y/t20-worldcup-analytics/main/images/powerbi_overview.png" alt="T20 World Cup Power BI Dashboard" />
             <h3>ICC Men's T20 World Cup — Analytics &amp; Match Prediction</h3>
             <p>
               End-to-end pipeline analyzing 19 years of T20 World Cup cricket from raw Cricsheet JSONs to interactive Power BI dashboards and match outcome prediction.
